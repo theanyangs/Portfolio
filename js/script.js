@@ -26,16 +26,10 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 
-document.addEventListener("DOMContentLoaded", () => {
-  const menuIcon = document.getElementById("menu-icon");
-  const navLinks = document.getElementById("nav-links");
 
-  menuIcon.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
-  });
-});
-
-
+function toggleMenu() {
+  document.querySelector('.nav-links').classList.toggle('active');
+}
 // Contact form submission handler
 document.getElementById('contactForm').addEventListener('submit', (e) => {
     e.preventDefault();

@@ -142,17 +142,25 @@ nav a:hover, nav a.active {
 }
 
 .hero {
+    border-radius: 15px;
     min-height: 100vh;
     display: flex;
     align-items: center;
-    border-radius: 20px;
-    padding: 0 5%;
-    background: linear-gradient(135deg, #353639 0%, #4a4c56 100%);
-    position: relative;
-    overflow: hidden;
-    opacity: 25%;
-    
+    justify-content: center;
+
+    /* Glass background base */
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.08),
+        rgba(255, 255, 255, 0.02)
+    );
+
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
 }
+
 
 .hero-content {
     max-width: 1400px;
@@ -286,7 +294,8 @@ nav a:hover, nav a.active {
 .profile-placeholder {
     font-size: 8rem;
     color: #4ade80;
-    opacity: 0.3;
+    /* opacity: 0.3; */
+    
     
     
 }
@@ -297,8 +306,8 @@ nav a:hover, nav a.active {
 }
 
 section {
-    padding: 5rem 5%;
-    max-width: 1400px;
+    padding: 0rem 3%;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -348,11 +357,19 @@ h2 {
 }
 
 .skill-item {
-    background: #252936;
+
     padding: 1.5rem;
     border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
     transition: all 0.3s;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.08),
+        rgba(255, 255, 255, 0.02)
+    );
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 .skill-item:hover {
@@ -373,11 +390,20 @@ h2 {
 }
 
 .service-card {
-    background: #252936;
     padding: 2.5rem;
     border-radius: 15px;
     border: 1px solid rgba(255, 255, 255, 0.1);
     transition: all 0.4s;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.08),
+        rgba(255, 255, 255, 0.02)
+    );
+
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 .service-card:hover {
@@ -397,6 +423,7 @@ h2 {
     font-size: 2rem;
     color: #4ade80;
     margin-bottom: 1.5rem;
+    
 }
 
 .service-card h3 {
@@ -428,12 +455,20 @@ h2 {
 .form-group textarea {
     width: 100%;
     padding: 1rem;
-    background: #252936;
-    border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 8px;
-    color: #fff;
     font-family: inherit;
     transition: border-color 0.3s;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.08),
+        rgba(255, 255, 255, 0.02)
+    );
+
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    
 }
 
 .form-group input:focus,
